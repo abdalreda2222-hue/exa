@@ -1,0 +1,9 @@
+{
+  "name": "EAX Blue Echo",
+  "short_name": "EAX Blue Echo",
+  "start_url": "/exa/",
+  "scope": "/exa/",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#111111"
+}
